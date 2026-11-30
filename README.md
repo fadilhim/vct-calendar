@@ -67,11 +67,13 @@ Logs go to `logs/daily.log`. The job refuses to run twice at once and writes not
 ssh cloudra
 git clone https://github.com/fadilhim/vct-calendar.git
 cd vct-calendar
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+curl -sS https://bootstrap.pypa.io/get-pip.py | python3 - --user
+python3 -m pip install --user -r requirements.txt
 chmod +x scripts/daily-update.sh
 crontab -e   # add the line above
 ```
+
+The script uses `.venv/bin/python` when a virtualenv exists and falls back to the system `python3`.
 
 ### Audit (Check Parity With vlr.gg)
 

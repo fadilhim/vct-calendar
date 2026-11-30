@@ -10,8 +10,15 @@ set -Eeuo pipefail
 APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 CALENDAR_FILE="${CALENDAR_FILE:-vct-2026.ics}"
 BRANCH="${BRANCH:-main}"
-PYTHON_BIN="${PYTHON_BIN:-$APP_DIR/.venv/bin/python}"
 LOG_FILE="${LOG_FILE:-$APP_DIR/logs/daily.log}"
+
+if [ -z "${PYTHON_BIN:-}" ]; then
+  if [ -x "$APP_DIR/.venv/bin/python" ]; then
+    PYTHON_BIN="$APP_DIR/.venv/bin/python"
+  else
+    PYTHON_BIN="$(command -v python3)"
+  fi
+fi
 
 mkdir -p "$(dirname "$LOG_FILE")"
 exec >>"$LOG_FILE" 2>&1
@@ -29,7 +36,7 @@ if ! flock -n 9; then
 fi
 
 [[ -x "$PYTHON_BIN" ]] || {
-  log "ERROR: no python at $PYTHON_BIN, run: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt"
+  log "ERROR: no python at $PYTHON_BIN"
   exit 1
 }
 
