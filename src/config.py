@@ -9,12 +9,8 @@ VCT_INDEX_URL = f"{BASE_URL}/vct/?region=all&stage=all"
 # Full VCT archive, newest first. Used by scripts/audit.py and scripts/backfill.py.
 VCT_ARCHIVE_URL = f"{BASE_URL}/events/?tier=60"
 
-# Event page tabs that can hold matches. Missing tabs are skipped.
+# Event page tabs that can hold matches.
 EVENT_TABS = ("", "/playoffs", "/group-stage", "/swiss-stage")
-
-# Event names containing any of these fragments are skipped. Empty means include
-# everything the VCT index lists, which is the default.
-EXCLUDED_EVENT_NAME_FRAGMENTS: tuple[str, ...] = ()
 
 REQUEST_DELAY = 1.0
 REQUEST_TIMEOUT = 30

@@ -57,3 +57,5 @@ scripts/windows/
 
 docs/
 CONTEXT.md
+# Local agent/IDE settings
+.claude/

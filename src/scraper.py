@@ -23,7 +23,6 @@ from bs4 import BeautifulSoup
 from .config import (
     BASE_URL,
     EVENT_TABS,
-    EXCLUDED_EVENT_NAME_FRAGMENTS,
     HEADERS,
     REQUEST_DELAY,
     REQUEST_RETRIES,
@@ -107,8 +106,6 @@ def parse_event_list(soup: BeautifulSoup) -> list[Tournament]:
         if not name:
             slug = card["href"].rstrip("/").rsplit("/", 1)[-1]
             name = slug.replace("-", " ").title()
-        if any(fragment.lower() in name.lower() for fragment in EXCLUDED_EVENT_NAME_FRAGMENTS):
-            continue
 
         events[event_id] = Tournament(
             event_id=event_id,

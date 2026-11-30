@@ -51,7 +51,27 @@ python3 update_calendar.py
 
 This updates team names (TBD → actual teams), kickoff times (reschedules), and match status. Events are matched by match id, so a rescheduled match moves instead of duplicating, and nothing is ever removed from the calendar.
 
-For VPS automation that refreshes and pushes `vct-2026.ics` on a cron schedule, see [docs/vps-cron.md](docs/vps-cron.md).
+### Daily Updates
+
+`scripts/daily-update.sh` pulls the latest code, regenerates the calendar, and pushes `vct-2026.ics` when it changed. It runs on cloudra from cron:
+
+```cron
+0 6 * * * /home/barnacleman/vct-calendar/scripts/daily-update.sh
+```
+
+Logs go to `logs/daily.log`. The job refuses to run twice at once and writes nothing when vlr.gg has no changes.
+
+### One-time server setup
+
+```bash
+ssh cloudra
+git clone https://github.com/fadilhim/vct-calendar.git
+cd vct-calendar
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+chmod +x scripts/daily-update.sh
+crontab -e   # add the line above
+```
 
 ### Audit (Check Parity With vlr.gg)
 
