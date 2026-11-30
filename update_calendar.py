@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Update existing VCT 2026 ICS calendar with latest data from vlr.gg."""
+"""Update the VCT ICS calendar with the latest schedules from vlr.gg."""
 
+import argparse
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -9,123 +10,110 @@ from icalendar import Calendar, vDatetime
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from src.calendar_generator import UTC, match_to_event
-from src.config import STAGES
-from src.scraper import scrape_all_matches
+from src.calendar_generator import UTC, create_calendar, match_to_event
+from src.models import Match
+from src.scraper import get_vct_events, scrape_events
 
 CALENDAR_FILE = "vct-2026.ics"
 
-
-def load_existing_calendar(path: str) -> tuple[Calendar, dict]:
-    """Load existing ICS file and extract UIDs."""
-    with open(path, "rb") as f:
-        cal = Calendar.from_ical(f.read())
-
-    existing_uids = {}
-    for component in cal.walk():
-        if component.name == "VEVENT":
-            uid = str(component.get("uid", ""))
-            if uid:
-                existing_uids[uid] = component
-
-    return cal, existing_uids
+UPDATABLE_FIELDS = ("summary", "dtstart", "dtend", "status")
 
 
-def update_calendar(calendar_path: str) -> dict:
-    """Update the calendar with fresh data from current and upcoming VCT events.
+def load_calendar(path: str) -> tuple[Calendar, dict]:
+    """Load the existing calendar, or start a fresh one if there is no file yet."""
+    if not Path(path).exists():
+        return create_calendar(), {}
 
-    Updates existing events and appends new ones.
+    with open(path, "rb") as handle:
+        calendar = Calendar.from_ical(handle.read())
+
+    existing = {
+        str(component.get("uid", "")): component
+        for component in calendar.walk("VEVENT")
+        if component.get("uid")
+    }
+    return calendar, existing
+
+
+def merge_matches(calendar: Calendar, existing: dict, matches: list[Match]) -> dict:
+    """Upsert matches into the calendar by UID.
+
+    Existing events are never removed: past results stay in the calendar, and a match
+    that temporarily disappears from vlr does not vanish from someone's calendar.
     """
-    print(f"Loading existing calendar from {calendar_path}...")
-    cal, existing_uids = load_existing_calendar(calendar_path)
-    print(f"Found {len(existing_uids)} existing events")
-
-    stages = list(STAGES)
-
-    print(f"\nScraping latest data from vlr.gg for current and upcoming events: {', '.join(stages)}")
-    matches = []
-    for stage in stages:
-        print(f"  Fetching {stage}...")
-        stage_matches = scrape_all_matches(stage)
-        matches.extend(stage_matches)
-    print(f"Found {len(matches)} total matches from vlr.gg")
-
-    stats = {"added": 0, "updated": 0, "unchanged": 0, "skipped_no_time": 0}
+    stats = {"added": 0, "updated": 0, "unchanged": 0, "unscheduled": 0}
 
     for match in matches:
+        event = match_to_event(match)
+        if event is None:
+            stats["unscheduled"] += 1
+            continue
+
         uid = match.uid
-
-        if not match.datetime_wib:
-            stats["skipped_no_time"] += 1
-            continue
-
-        new_event = match_to_event(match)
-
-        if not new_event:
-            stats["skipped_no_time"] += 1
-            continue
-
-        if uid not in existing_uids:
-            cal.add_component(new_event)
-            existing_uids[uid] = new_event
+        if uid not in existing:
+            calendar.add_component(event)
+            existing[uid] = event
             stats["added"] += 1
-            print(f"  Added {uid}: {new_event.get('summary', '')}")
             continue
 
-        existing_event = existing_uids[uid]
-
+        current = existing[uid]
         changes = []
 
-        old_summary = str(existing_event.get("summary", ""))
-        new_summary = str(new_event.get("summary", ""))
-        if old_summary != new_summary:
-            changes.append(f"summary: '{old_summary}' → '{new_summary}'")
+        if str(current.get("summary", "")) != str(event.get("summary", "")):
+            changes.append("summary")
 
-        old_start = existing_event.get("dtstart")
-        new_start = new_event.get("dtstart")
-        if old_start and new_start:
-            old_dt = old_start.dt if hasattr(old_start, 'dt') else old_start
-            new_dt = new_start.dt if hasattr(new_start, 'dt') else new_start
-            if old_dt != new_dt:
-                changes.append(f"time: {old_dt} → {new_dt}")
+        current_start = current.get("dtstart")
+        if current_start is not None and current_start.dt != event.get("dtstart").dt:
+            changes.append("time")
 
-        old_status = str(existing_event.get("status", ""))
-        new_status = str(new_event.get("status", ""))
-        if old_status != new_status:
-            changes.append(f"status: {old_status} → {new_status}")
+        if str(current.get("status", "")) != str(event.get("status", "")):
+            changes.append("status")
 
-        if changes:
-            existing_event["summary"] = new_event["summary"]
-            existing_event["dtstart"] = new_event["dtstart"]
-            existing_event["dtend"] = new_event["dtend"]
-            existing_event["status"] = new_event["status"]
-            existing_event["dtstamp"] = vDatetime(datetime.now(UTC))
-
-            print(f"  Updated {uid}: {', '.join(changes)}")
-            stats["updated"] += 1
-        else:
+        if not changes:
             stats["unchanged"] += 1
+            continue
 
-    with open(calendar_path, "wb") as f:
-        f.write(cal.to_ical())
-
-    print(f"\nUpdate complete:")
-    print(f"  - Added: {stats['added']}")
-    print(f"  - Updated: {stats['updated']}")
-    print(f"  - Unchanged: {stats['unchanged']}")
-    print(f"  - Skipped (no time): {stats['skipped_no_time']}")
-    print(f"\nSaved to {calendar_path}")
+        for field in UPDATABLE_FIELDS:
+            current[field] = event[field]
+        current["dtstamp"] = vDatetime(datetime.now(UTC))
+        stats["updated"] += 1
+        print(f"  Updated {uid}: {', '.join(changes)}")
 
     return stats
 
 
-def main():
-    if not Path(CALENDAR_FILE).exists():
-        print(f"Error: {CALENDAR_FILE} not found. Run generate_calendar.py first.")
-        sys.exit(1)
+def write_calendar(calendar: Calendar, path: str) -> None:
+    with open(path, "wb") as handle:
+        handle.write(calendar.to_ical())
 
-    update_calendar(CALENDAR_FILE)
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--calendar", default=CALENDAR_FILE, help="Path to the ICS file.")
+    args = parser.parse_args()
+
+    calendar, existing = load_calendar(args.calendar)
+    print(f"Loaded {len(existing)} existing events from {args.calendar}")
+
+    print("Fetching VCT events from vlr.gg...")
+    events = get_vct_events()
+    print(f"Found {len(events)} events")
+
+    matches = scrape_events(events)
+    if not matches:
+        print("ERROR: scraped no matches, refusing to write the calendar.", file=sys.stderr)
+        return 1
+
+    stats = merge_matches(calendar, existing, matches)
+    write_calendar(calendar, args.calendar)
+
+    print(f"\nWrote {args.calendar} with {len(existing)} events")
+    print(
+        f"  added {stats['added']}, updated {stats['updated']}, "
+        f"unchanged {stats['unchanged']}, unscheduled {stats['unscheduled']}"
+    )
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

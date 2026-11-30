@@ -4,19 +4,20 @@ from datetime import datetime, timedelta
 from typing import Optional
 from zoneinfo import ZoneInfo
 
-from icalendar import Calendar, Event, vText
+from icalendar import Calendar, Event
 
 from .models import Match
 
-
-WIB = ZoneInfo("Asia/Jakarta")  # UTC+7
 UTC = ZoneInfo("UTC")
+
+# vlr.gg does not publish match durations. Two hours covers a Bo3 plus pre-show.
+MATCH_DURATION = timedelta(hours=2)
 
 
 def create_calendar() -> Calendar:
     """Create a new ICS calendar with proper headers."""
     cal = Calendar()
-    cal.add("prodid", "-//VCT 2026 Calendar//vlr.gg//EN")
+    cal.add("prodid", "-//VCT Calendar//vlr.gg//EN")
     cal.add("version", "2.0")
     cal.add("calscale", "GREGORIAN")
     cal.add("method", "PUBLISH")
@@ -26,24 +27,17 @@ def create_calendar() -> Calendar:
 
 
 def match_to_event(match: Match) -> Optional[Event]:
-    """Convert a Match to an ICS Event."""
-    if not match.datetime_wib:
+    """Convert a Match to an ICS Event, or None when vlr has not scheduled it yet."""
+    if match.datetime_utc is None:
         return None
 
     event = Event()
-
     event.add("uid", match.uid)
     event.add("summary", match.summary)
-
-    dt_wib = match.datetime_wib.replace(tzinfo=WIB)
-    dt_utc = dt_wib.astimezone(UTC)
-
-    event.add("dtstart", dt_utc)
-    event.add("dtend", dt_utc + timedelta(hours=2))
-
+    event.add("dtstart", match.datetime_utc)
+    event.add("dtend", match.datetime_utc + MATCH_DURATION)
     event.add("description", f"Watch: {match.match_url}")
     event.add("url", match.match_url)
-
     event.add("dtstamp", datetime.now(UTC))
 
     if match.score1 and match.score2:
@@ -52,21 +46,3 @@ def match_to_event(match: Match) -> Optional[Event]:
         event.add("status", "TENTATIVE")
 
     return event
-
-
-def generate_ics(matches: list[Match], output_path: str = "vct-2026.ics") -> str:
-    """Generate an ICS file from a list of matches."""
-    cal = create_calendar()
-
-    events_added = 0
-    for match in matches:
-        event = match_to_event(match)
-        if event:
-            cal.add_component(event)
-            events_added += 1
-
-    with open(output_path, "wb") as f:
-        f.write(cal.to_ical())
-
-    print(f"Generated {output_path} with {events_added} events")
-    return output_path

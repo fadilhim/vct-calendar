@@ -1,14 +1,16 @@
-"""VCT Calendar - ICS generator for Valorant Champions Tour 2026."""
+"""VCT Calendar - ICS generator for the Valorant Champions Tour."""
 
-from .calendar_generator import generate_ics
+from .calendar_generator import create_calendar, match_to_event
 from .models import Match, Tournament
-from .scraper import get_matches_from_tournament, get_tournaments, scrape_all_matches
+from .scraper import get_archive_events, get_vct_events, parse_event_matches, scrape_events
 
 __all__ = [
     "Match",
     "Tournament",
-    "get_tournaments",
-    "get_matches_from_tournament",
-    "scrape_all_matches",
-    "generate_ics",
+    "create_calendar",
+    "get_archive_events",
+    "get_vct_events",
+    "match_to_event",
+    "parse_event_matches",
+    "scrape_events",
 ]

@@ -1,8 +1,8 @@
-# VCT 2026 Calendar
+# VCT Calendar
 
-📅 **Subscribe to VCT 2026 matches in your calendar app.**
+📅 **Subscribe to VCT matches in your calendar app.**
 
-ICS calendar for Valorant Champions Tour 2026, automatically updated from [vlr.gg](https://www.vlr.gg).
+ICS calendar for the Valorant Champions Tour, generated from [vlr.gg](https://www.vlr.gg). It covers every stage the VCT index lists for the current season (Kickoff, Masters, Champions, Cups, qualifiers) and keeps rolling forward as vlr.gg adds new seasons.
 
 ## 🔗 Subscribe (Recommended)
 
@@ -17,7 +17,8 @@ https://raw.githubusercontent.com/fadilhim/vct-calendar/main/vct-2026.ics
 | **Google Calendar** | Settings → Add calendar → From URL  |
 | **Apple Calendar**  | File → New Calendar Subscription    |
 | **Outlook**         | Add calendar → Subscribe from web   |
-\
+
+The filename is historical. The calendar itself is not tied to a year.
 
 ## 📋 Regions Included
 
@@ -29,7 +30,7 @@ https://raw.githubusercontent.com/fadilhim/vct-calendar/main/vct-2026.ics
 ## 📅 Event Format
 
 ```
-VCT 2026 Pacific Kickoff - Paper Rex vs T1 (Upper Round 2)
+VCT 2027: America Kickoff - North America Qualifier Playoffs - Cloud9 vs QoR (Upper Quarterfinal)
 ```
 
 ## 🛠️ For Contributors
@@ -42,22 +43,47 @@ pip install -r requirements.txt
 
 ### Update (Refresh Data)
 
-Update current and upcoming VCT 2026 events with latest data from vlr.gg:
+Refresh the calendar from vlr.gg:
 
 ```bash
 python3 update_calendar.py
 ```
 
+This updates team names (TBD → actual teams), kickoff times (reschedules), and match status. Events are matched by match id, so a rescheduled match moves instead of duplicating, and nothing is ever removed from the calendar.
+
 For VPS automation that refreshes and pushes `vct-2026.ics` on a cron schedule, see [docs/vps-cron.md](docs/vps-cron.md).
 
-This updates:
-- Team names (TBD → actual teams)
-- Match times (reschedules)
-- Match status (completed)
+### Audit (Check Parity With vlr.gg)
 
-## 📅 VCT 2026 Stages
+Verify that every scheduled match on vlr.gg is in the calendar with the same kickoff time:
 
-The update command checks all configured VCT 2026 stages, including both Masters events. Past tournaments stay in the calendar but are not refreshed, and future tournaments are only scraped starting H-7 (7 days before the tournament start date).
+```bash
+python3 scripts/audit.py
+```
+
+It prints missing events, missing matches, time mismatches, and event titles that still contain a timestamp, then exits non-zero if anything differs. Add `--archive-pages N` to also check the newest N pages of the VCT archive, which catches events that dropped off the index while the update job was not running.
+
+### Backfill
+
+Merge specific events that the index no longer lists, for example after downtime:
+
+```bash
+python3 scripts/backfill.py 2766 3166
+python3 scripts/backfill.py https://www.vlr.gg/event/2766/valorant-champions-2026
+```
+
+### Tests
+
+```bash
+pip install -r requirements-dev.txt
+python3 -m pytest tests
+```
+
+## ⚙️ How It Works
+
+1. `update_calendar.py` reads `/vct/?region=all&stage=all`, which lists every stage of the current season. No stage ids or season years are configured.
+2. Each event page (and its bracket tabs) is scanned for match cards. Every card carries the kickoff time as a UTC epoch in `data-utc-ts` and the teams in its `title` attribute, so extraction does not depend on rendered text, timezones, or bracket widget markup.
+3. Matches are upserted into the ICS by match id. Existing events are updated in place and never deleted.
 
 ## ⚠️ Disclaimer
 
