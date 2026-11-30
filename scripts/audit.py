@@ -45,12 +45,12 @@ def main() -> int:
     calendar_events = load_calendar_events(args.calendar)
     print(f"Calendar: {len(calendar_events)} events in {args.calendar}")
 
-    events = get_vct_events()
+    events, excluded = get_vct_events()
     if args.archive_pages:
         known_ids = {event.event_id for event in events}
         archived = get_archive_events(args.archive_pages)
         events += [event for event in archived if event.event_id not in known_ids]
-    print(f"vlr.gg: {len(events)} events")
+    print(f"vlr.gg: {len(events)} events ({len(excluded)} excluded by config)")
 
     missing_events = []
     missing_matches = []

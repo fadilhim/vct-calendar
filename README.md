@@ -107,6 +107,8 @@ python3 -m pytest tests
 2. Each event page (and its bracket tabs) is scanned for match cards. Every card carries the kickoff time as a UTC epoch in `data-utc-ts` and the teams in its `title` attribute, so extraction does not depend on rendered text, timezones, or bracket widget markup.
 3. Matches are upserted into the ICS by match id. Existing events are updated in place and never deleted.
 
+Amateur open qualifiers and non-VCT events are kept out of the calendar. The list lives in `EXCLUDED_EVENT_NAME_FRAGMENTS` in `src/config.py`; the updater also prunes anything an earlier run already wrote for an excluded event.
+
 ## ⚠️ Disclaimer
 
 This project is **not affiliated with or endorsed by Riot Games or vlr.gg**.

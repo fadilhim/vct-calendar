@@ -165,3 +165,87 @@ def test_event_name_falls_back_to_slug():
     events = parse_event_list(soup)
 
     assert events[0].name == "Vct 2027 Emea Kickoff"
+
+
+def test_excluded_event_fragments_are_recognised():
+    from src.scraper import is_excluded_event
+
+    def event(name):
+        return Tournament(event_id="1", name=name, url="https://www.vlr.gg/event/1/x")
+
+    assert is_excluded_event(event("VCT 2027: EMEA Kickoff - Europe Open Qualifier"))
+    assert is_excluded_event(event("China National Tournament Season 7: Finals"))
+    assert not is_excluded_event(event("VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs"))
+    assert not is_excluded_event(event("VCT 2027: America Kickoff - Brazil Qualifier Playoffs"))
+
+
+def _match(match_id: str, event_name: str) -> Match:
+    return Match(
+        match_id=match_id,
+        event_name=event_name,
+        phase="Upper Quarterfinal",
+        team1="A",
+        team2="B",
+        datetime_utc=datetime(2026, 12, 1, 22, 0, tzinfo=timezone.utc),
+        match_url=f"https://www.vlr.gg/{match_id}/x",
+    )
+
+
+def test_prune_drops_only_excluded_events():
+    from update_calendar import prune_events
+
+    calendar = create_calendar()
+    existing: dict = {}
+    merge_matches(
+        calendar,
+        existing,
+        [
+            _match("1", "VCT 2027: EMEA Kickoff - Europe Open Qualifier"),
+            _match("2", "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs"),
+            _match("3", "China National Tournament Season 7: Finals"),
+        ],
+    )
+
+    removed = prune_events(
+        calendar,
+        existing,
+        [
+            Tournament(
+                event_id="1",
+                name="VCT 2027: EMEA Kickoff - Europe Open Qualifier",
+                url="https://www.vlr.gg/event/1/vct-2027-emea-kickoff-europe-open-qualifier",
+            ),
+            Tournament(
+                event_id="3",
+                name="China National Tournament Season 7: Finals",
+                url="https://www.vlr.gg/event/3/china-national-tournament-season-7-finals",
+            ),
+        ],
+    )
+
+    assert removed == 2
+    assert list(existing) == ["match-2@vlr.gg"]
+    assert len(list(Calendar.from_ical(calendar.to_ical()).walk("VEVENT"))) == 1
+
+
+def test_rename_folds_legacy_event_names():
+    from update_calendar import rename_legacy_events
+
+    calendar = create_calendar()
+    existing: dict = {}
+    merge_matches(
+        calendar,
+        existing,
+        [_match("1", "VCT 2027 America Kickoff Brazil Qualifier Playoffs")],
+    )
+
+    event = Tournament(
+        event_id="3183",
+        name="VCT 2027: America Kickoff - Brazil Qualifier Playoffs",
+        url="https://www.vlr.gg/event/3183/vct-2027-america-kickoff-brazil-qualifier-playoffs",
+    )
+
+    assert rename_legacy_events(calendar, [event]) == 1
+    assert existing["match-1@vlr.gg"]["summary"].startswith(
+        "VCT 2027: America Kickoff - Brazil Qualifier Playoffs - A vs B"
+    )

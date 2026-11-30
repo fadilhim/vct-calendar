@@ -23,6 +23,7 @@ from bs4 import BeautifulSoup
 from .config import (
     BASE_URL,
     EVENT_TABS,
+    EXCLUDED_EVENT_NAME_FRAGMENTS,
     HEADERS,
     REQUEST_DELAY,
     REQUEST_RETRIES,
@@ -116,9 +117,28 @@ def parse_event_list(soup: BeautifulSoup) -> list[Tournament]:
     return list(events.values())
 
 
-def get_vct_events() -> list[Tournament]:
-    """Every event in the rolling VCT index: all stages of the current season."""
-    return parse_event_list(get_soup(VCT_INDEX_URL))
+def legacy_event_name(url: str) -> str:
+    """The slug-derived event name that earlier versions wrote, e.g. "VCT 2027 America Kickoff"."""
+    slug = url.rstrip("/").rsplit("/", 1)[-1]
+    return slug.replace("-", " ").title().replace("Vct", "VCT").replace("Emea", "EMEA")
+
+
+def is_excluded_event(event: Tournament) -> bool:
+    """Whether an event matches one of the excluded name fragments."""
+    name = event.name.lower()
+    return any(fragment.lower() in name for fragment in EXCLUDED_EVENT_NAME_FRAGMENTS)
+
+
+def get_vct_events() -> tuple[list[Tournament], list[Tournament]]:
+    """Events to scrape, plus the events the config excludes.
+
+    The excluded events come back so the calendar can drop entries an earlier run
+    already wrote for them.
+    """
+    events = parse_event_list(get_soup(VCT_INDEX_URL))
+    included = [event for event in events if not is_excluded_event(event)]
+    excluded = [event for event in events if is_excluded_event(event)]
+    return included, excluded
 
 
 def get_archive_events(pages: int = 1) -> list[Tournament]:

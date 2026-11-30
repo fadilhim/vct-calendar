@@ -12,6 +12,11 @@ VCT_ARCHIVE_URL = f"{BASE_URL}/events/?tier=60"
 # Event page tabs that can hold matches.
 EVENT_TABS = ("", "/playoffs", "/group-stage", "/swiss-stage")
 
+# Event names containing any of these fragments are kept out of the calendar. Open
+# qualifiers are amateur brackets with hundreds of matches, and the China National
+# Tournament is not a VCT event.
+EXCLUDED_EVENT_NAME_FRAGMENTS = ("Open Qualifier", "China National Tournament")
+
 REQUEST_DELAY = 1.0
 REQUEST_TIMEOUT = 30
 REQUEST_RETRIES = 2
