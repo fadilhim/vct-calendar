@@ -8136,11 +8136,11 @@ URL:https://www.vlr.gg/795468/godx-vs-xipto-esports-vct-2027-pacific-kicko
  ff-thailand-qualifier-1-ubf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027 Pacific Kickoff Thailand Qualifier 1 - Xipto Esports vs 8
- :00 pm WIB\, Nov 30 (Grand Final)
+SUMMARY:VCT 2027 Pacific Kickoff Thailand Qualifier 1 - Xipto Esports vs G
+ ODX (Grand Final)
 DTSTART:20261130T130000Z
 DTEND:20261130T150000Z
-DTSTAMP:20261130T112938Z
+DTSTAMP:20261130T135015Z
 UID:match-795473@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795473/xipto-esports-vs-tbd-vct-2027
  -pacific-kickoff-thailand-qualifier-1-gf
@@ -8319,10 +8319,10 @@ URL:https://www.vlr.gg/795425/fancy-united-esports-vs-shang-vct-2027-pacif
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027 Pacific Kickoff Vietnam Qualifier - Fancy United Esports 
- vs 8:30 pm WIB\, Nov 30 (Grand Final)
-DTSTART:20261130T133000Z
-DTEND:20261130T153000Z
-DTSTAMP:20261130T112938Z
+ vs 9:30 pm WIB\, Nov 30 (Grand Final)
+DTSTART:20261130T143000Z
+DTEND:20261130T163000Z
+DTSTAMP:20261130T135015Z
 UID:match-795426@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795426/fancy-united-esports-vs-tbd-v
  ct-2027-pacific-kickoff-vietnam-qualifier-gf
@@ -9032,11 +9032,11 @@ URL:https://www.vlr.gg/795962/fennel-vs-scarz-vct-2027-pacific-kickoff-jap
  an-qualifier-ubqf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027 Pacific Kickoff Korea Qualifier - Nongshim RedForce vs 5:
- 00 pm WIB\, Dec 1 (Upper Semifinals)
+SUMMARY:VCT 2027 Pacific Kickoff Korea Qualifier - Nongshim RedForce vs No
+ t Outdone Anywhere (Upper Semifinals)
 DTSTART:20261201T100000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261130T112938Z
+DTSTAMP:20261130T135015Z
 UID:match-795639@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795639/nongshim-redforce-vs-tbd-vct-
  2027-pacific-kickoff-korea-qualifier-ubsf
@@ -9045,11 +9045,11 @@ URL:https://www.vlr.gg/795639/nongshim-redforce-vs-tbd-vct-2027-pacific-ki
  ckoff-korea-qualifier-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027 Pacific Kickoff Korea Qualifier - For You vs 3:00 pm WIB\
- , Dec 2 (Lower Round 1)
+SUMMARY:VCT 2027 Pacific Kickoff Korea Qualifier - For You vs ToBe Gaming 
+ (Lower Round 1)
 DTSTART:20261202T080000Z
 DTEND:20261202T100000Z
-DTSTAMP:20261130T112938Z
+DTSTAMP:20261130T135015Z
 UID:match-795643@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795643/for-you-vs-tbd-vct-2027-pacif
  ic-kickoff-korea-qualifier-lr1
