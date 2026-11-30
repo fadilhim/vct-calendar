@@ -41,7 +41,7 @@ fi
 }
 
 log "Pulling $BRANCH"
-git pull --ff-only --quiet
+git pull --rebase --quiet
 
 log "Refreshing $CALENDAR_FILE"
 "$PYTHON_BIN" update_calendar.py
