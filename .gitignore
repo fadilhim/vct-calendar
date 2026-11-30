@@ -59,3 +59,7 @@ docs/
 CONTEXT.md
 # Local agent/IDE settings
 .claude/
+
+# Daily job runtime files
+logs/
+.calendar-update.lock

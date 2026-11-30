@@ -48,11 +48,15 @@ log "Refreshing $CALENDAR_FILE"
 
 if git diff --quiet -- "$CALENDAR_FILE"; then
   log "No calendar changes"
-  exit 0
+else
+  log "Committing $CALENDAR_FILE"
+  git add -- "$CALENDAR_FILE"
+  git commit --quiet -m "chore: update VCT calendar ICS" -- "$CALENDAR_FILE"
 fi
 
-log "Committing and pushing $CALENDAR_FILE"
-git add -- "$CALENDAR_FILE"
-git commit --quiet -m "chore: update VCT calendar ICS" -- "$CALENDAR_FILE"
-git push --quiet origin "$BRANCH"
-log "Done"
+# Push whenever anything is still unpublished, so a failed push self-heals.
+if [ -n "$(git log --oneline "origin/$BRANCH..HEAD")" ]; then
+  log "Pushing $BRANCH"
+  git push --quiet origin "$BRANCH"
+  log "Done"
+fi
