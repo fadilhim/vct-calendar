@@ -7876,11 +7876,11 @@ URL:https://www.vlr.gg/793768/contra-vs-streamer-arena-vct-2027-america-ki
  ckoff-latam-north-qualifier-playoffs-swiss-stage-r3-1-1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - TBD vs TBD (Upper Se
- mifinal)
+SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - Eternal Fire vs PCIF
+ IC Esports (Upper Semifinal)
 DTSTART:20261202T143000Z
 DTEND:20261202T163000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261201T060344Z
 UID:match-794132@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794132/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-ubsf
@@ -7889,11 +7889,11 @@ URL:https://www.vlr.gg/794132/tbd-vct-2027-emea-kickoff-t-rkiye-qualifier-
  playoffs-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - TBD vs TBD (Upper Se
- mifinal)
+SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - Galatasaray Esports 
+ vs Fire Flux Esports (Upper Semifinal)
 DTSTART:20261202T173000Z
 DTEND:20261202T193000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261201T060344Z
 UID:match-794133@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794133/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-ubsf
@@ -8439,11 +8439,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - VARREL vs Dplus Espo
  rts (Upper Quarterfinal)
 DTSTART:20261201T060000Z
 DTEND:20261201T080000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261201T060344Z
 UID:match-795637@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795637/varrel-vs-dplus-esports-vct-2
  027-pacific-kickoff-korea-qualifier-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795637/varrel-vs-dplus-esports-vct-2027-pacific-kic
  koff-korea-qualifier-ubqf
 END:VEVENT
@@ -9174,11 +9174,11 @@ SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - PCIFIC Esports vs Be
  şiktaş Esports (Decider B)
 DTSTART:20261130T173000Z
 DTEND:20261130T193000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261201T060344Z
 UID:match-793642@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793642/pcific-esports-vs-be-ikta-esp
  orts-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-decider-b
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/793642/pcific-esports-vs-be-ikta-esports-vct-2027-e
  mea-kickoff-t-rkiye-qualifier-playoffs-decider-b
 END:VEVENT
