@@ -104,7 +104,7 @@ python3 -m pytest tests
 ## ⚙️ How It Works
 
 1. `update_calendar.py` reads `/vct/?region=all&stage=all`, which lists every stage of the current season. No stage ids or season years are configured.
-2. Each event page (and its bracket tabs) is scanned for match cards. Every card carries the kickoff time as a UTC epoch in `data-utc-ts` and the teams in its `title` attribute, so extraction does not depend on rendered text, timezones, or bracket widget markup.
+2. Each event overview is scanned for match cards and links to other bracket stages. The overview already shows the active stage, so only the remaining linked stages are fetched, rather than guessing tab URLs. Requests share an HTTP connection pool and retain a one-second delay between fetches. Every card carries the kickoff time as a UTC epoch in `data-utc-ts` and the teams in its `title` attribute, so extraction does not depend on rendered text, timezones, or bracket widget markup.
 3. Matches are upserted into the ICS by match id. Existing events are updated in place and never deleted.
 
 Amateur open qualifiers and non-VCT events are kept out of the calendar. The list lives in `EXCLUDED_EVENT_NAME_FRAGMENTS` in `src/config.py`; the updater also prunes anything an earlier run already wrote for an excluded event.

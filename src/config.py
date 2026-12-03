@@ -9,9 +9,6 @@ VCT_INDEX_URL = f"{BASE_URL}/vct/?region=all&stage=all"
 # Full VCT archive, newest first. Used by scripts/audit.py and scripts/backfill.py.
 VCT_ARCHIVE_URL = f"{BASE_URL}/events/?tier=60"
 
-# Event page tabs that can hold matches.
-EVENT_TABS = ("", "/playoffs", "/group-stage", "/swiss-stage")
-
 # Event names containing any of these fragments are kept out of the calendar. Open
 # qualifiers are amateur brackets with hundreds of matches, and the China National
 # Tournament is not a VCT event.
