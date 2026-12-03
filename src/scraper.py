@@ -22,7 +22,6 @@ from bs4 import BeautifulSoup
 
 from .config import (
     BASE_URL,
-    EVENT_TABS,
     EXCLUDED_EVENT_NAME_FRAGMENTS,
     HEADERS,
     REQUEST_DELAY,
@@ -35,6 +34,10 @@ from .models import Match, Tournament
 
 EVENT_HREF = re.compile(r"^/event/(\d+)/")
 MATCH_HREF = re.compile(r"^/(\d{5,7})/")
+
+# Share the connection pool across this single-threaded scraper's requests.
+HTTP_SESSION = requests.Session()
+HTTP_SESSION.headers.update(HEADERS)
 
 # Trailing slug tokens that name a round, e.g. `...-ubsf-a` -> "Upper Semifinal A".
 ROUND_LABELS = {
@@ -71,7 +74,7 @@ def get_page(url: str) -> tuple[BeautifulSoup, str]:
 
     for attempt in range(REQUEST_RETRIES + 1):
         try:
-            response = requests.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+            response = HTTP_SESSION.get(url, timeout=REQUEST_TIMEOUT)
             response.raise_for_status()
             time.sleep(REQUEST_DELAY)
             return BeautifulSoup(response.text, "html.parser"), response.url
@@ -245,18 +248,31 @@ def parse_matches_from_soup(soup: BeautifulSoup, event: Tournament) -> dict[str,
     return matches
 
 
+def parse_event_stage_urls(soup: BeautifulSoup, event: Tournament) -> list[str]:
+    """Discover bracket stage links; the overview already renders the active stage."""
+    overview_url = event.url.rstrip("/")
+    stage_prefix = overview_url + "/"
+    stage_urls: dict[str, None] = {}
+
+    for link in soup.select("a.wf-subnav-item[href]"):
+        if "mod-active" in link.get("class", []):
+            continue
+        stage_url = urljoin(overview_url, link["href"]).rstrip("/")
+        # Ignore other events, external hosts, and non-bracket navigation.
+        if stage_url.startswith(stage_prefix):
+            stage_urls[stage_url] = None
+
+    return list(stage_urls)
+
+
 def parse_event_matches(event: Tournament) -> list[Match]:
-    """Every scheduled match for an event, across all of its bracket tabs.
+    """Read the overview and its linked bracket stages, propagating fetch failures."""
+    soup = get_soup(event.url)
+    matches = parse_matches_from_soup(soup, event)
 
-    vlr serves every tab path with HTTP 200, including made-up ones, so a request
-    error is always a real failure and is allowed to propagate rather than being
-    silently treated as an event with no matches.
-    """
-    matches: dict[str, Match] = {}
-
-    for tab in EVENT_TABS:
-        soup = get_soup(event.url + tab)
-        matches.update(parse_matches_from_soup(soup, event))
+    for stage_url in parse_event_stage_urls(soup, event):
+        stage_soup = get_soup(stage_url)
+        matches.update(parse_matches_from_soup(stage_soup, event))
 
     return list(matches.values())
 
