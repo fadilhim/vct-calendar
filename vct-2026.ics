@@ -6951,13 +6951,13 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: America Kickoff - North America Qualifier Playoffs - cou
  nterfeit vs Oafs (Lower Round 2)
-DTSTART:20261204T003000Z
-DTEND:20261204T023000Z
-DTSTAMP:20261203T060123Z
+DTSTART:20261204T000500Z
+DTEND:20261204T020500Z
+DTSTAMP:20261204T060124Z
 UID:match-793745@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793745/tbd-vct-2027-america-kickoff-
  north-america-qualifier-playoffs-lr2
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/793745/tbd-vct-2027-america-kickoff-north-america-q
  ualifier-playoffs-lr2
 END:VEVENT
@@ -6966,20 +6966,20 @@ SUMMARY:VCT 2027: America Kickoff - North America Qualifier Playoffs - Clo
  ud9 vs Shopify Rebellion Black (Lower Round 2)
 DTSTART:20261203T220000Z
 DTEND:20261204T000000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-793746@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793746/tbd-vct-2027-america-kickoff-
  north-america-qualifier-playoffs-lr2
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/793746/tbd-vct-2027-america-kickoff-north-america-q
  ualifier-playoffs-lr2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: America Kickoff - North America Qualifier Playoffs - TBD
-  vs TBD (Lower Round 3)
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
-DTSTAMP:20261130T143719Z
+SUMMARY:VCT 2027: America Kickoff - North America Qualifier Playoffs - Oaf
+ s vs Shopify Rebellion Black (Lower Round 3)
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+DTSTAMP:20261204T060124Z
 UID:match-793747@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793747/tbd-vct-2027-america-kickoff-
  north-america-qualifier-playoffs-lr3
@@ -7397,11 +7397,11 @@ SUMMARY:VCT 2027: America Kickoff - Brazil Qualifier Playoffs - Team Solid
   vs Fluxo W7M (Lower Round 2)
 DTSTART:20261203T200000Z
 DTEND:20261203T220000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-792050@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/792050/team-solid-vs-fluxo-w7m-vct-2
  027-america-kickoff-brazil-qualifier-playoffs-lr2
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/792050/team-solid-vs-fluxo-w7m-vct-2027-america-kic
  koff-brazil-qualifier-playoffs-lr2
 END:VEVENT
@@ -7410,20 +7410,20 @@ SUMMARY:VCT 2027: America Kickoff - Brazil Qualifier Playoffs - Next vs Ma
  fiosos (Lower Round 2)
 DTSTART:20261203T230000Z
 DTEND:20261204T010000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-792051@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/792051/next-vs-mafiosos-vct-2027-ame
  rica-kickoff-brazil-qualifier-playoffs-lr2
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/792051/next-vs-mafiosos-vct-2027-america-kickoff-br
  azil-qualifier-playoffs-lr2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: America Kickoff - Brazil Qualifier Playoffs - TBD vs TBD
-  (Lower Round 3)
+SUMMARY:VCT 2027: America Kickoff - Brazil Qualifier Playoffs - Team Solid
+  vs Mafiosos (Lower Round 3)
 DTSTART:20261204T230000Z
 DTEND:20261205T010000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-792053@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/792053/tbd-vct-2027-america-kickoff-
  brazil-qualifier-playoffs-lr3
@@ -7488,20 +7488,20 @@ SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - 9z Gl
  obant vs University War (Upper Final)
 DTSTART:20261204T010000Z
 DTEND:20261204T030000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-794843@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794843/9z-globant-vs-university-war-
  vct-2027-america-kickoff-latam-south-qualifier-playoffs-ubf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794843/9z-globant-vs-university-war-vct-2027-americ
  a-kickoff-latam-south-qualifier-playoffs-ubf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - TBD v
- s TBD (Grand Final)
+SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - 9z Gl
+ obant vs TBD (Grand Final)
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-794844@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794844/tbd-vct-2027-america-kickoff-
  latam-south-qualifier-playoffs-gf
@@ -7514,20 +7514,20 @@ SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - EL LE
  GADO vs ARG.MIX (Lower Round 1)
 DTSTART:20261203T220000Z
 DTEND:20261204T000000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-794845@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794845/el-legado-vs-arg-mix-vct-2027
  -america-kickoff-latam-south-qualifier-playoffs-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794845/el-legado-vs-arg-mix-vct-2027-america-kickof
  f-latam-south-qualifier-playoffs-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - TBD v
- s TBD (Lower Final)
+SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - Unive
+ rsity War vs EL LEGADO (Lower Final)
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-794846@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794846/tbd-vct-2027-america-kickoff-
  latam-south-qualifier-playoffs-lbf
@@ -7906,20 +7906,20 @@ SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - Eternal Fire vs Gala
  tasaray Esports (Upper Final)
 DTSTART:20261203T143000Z
 DTEND:20261203T163000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-794134@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794134/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-ubf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794134/tbd-vct-2027-emea-kickoff-t-rkiye-qualifier-
  playoffs-ubf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - TBD vs TBD (Grand Fi
- nal)
+SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - Galatasaray Esports 
+ vs TBD (Grand Final)
 DTSTART:20261206T150000Z
 DTEND:20261206T170000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-794135@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794135/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-gf
@@ -7932,20 +7932,20 @@ SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - PCIFIC Esports vs Fi
  re Flux Esports (Lower Round 1)
 DTSTART:20261203T173000Z
 DTEND:20261203T193000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-794136@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794136/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794136/tbd-vct-2027-emea-kickoff-t-rkiye-qualifier-
  playoffs-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - TBD vs TBD (Lower Fi
- nal)
+SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - Eternal Fire vs PCIF
+ IC Esports (Lower Final)
 DTSTART:20261204T150000Z
 DTEND:20261204T170000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-794137@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794137/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-lbf
@@ -8927,11 +8927,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - QT DIG∞ vs LFT (Up
  per Quarterfinal)
 DTSTART:20261203T070000Z
 DTEND:20261203T090000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795961@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795961/qt-dig-vs-lft-vct-2027-pacifi
  c-kickoff-japan-qualifier-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795961/qt-dig-vs-lft-vct-2027-pacific-kickoff-japan
  -qualifier-ubqf
 END:VEVENT
@@ -8940,11 +8940,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - FENNEL vs SCARZ (Upp
  er Quarterfinal)
 DTSTART:20261203T100000Z
 DTEND:20261203T120000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795962@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795962/fennel-vs-scarz-vct-2027-paci
  fic-kickoff-japan-qualifier-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795962/fennel-vs-scarz-vct-2027-pacific-kickoff-jap
  an-qualifier-ubqf
 END:VEVENT
@@ -8979,33 +8979,33 @@ SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - Eintracht Fra
  nkfurt vs Mandatory (Semifinal A)
 DTSTART:20261203T160000Z
 DTEND:20261203T180000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795817@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795817/eintracht-frankfurt-vs-mandat
  ory-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795817/eintracht-frankfurt-vs-mandatory-vct-2027-em
  ea-kickoff-europe-qualifier-playoffs-playoffs-sf-a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - MIR vs CGN Es
  ports (Semifinal A)
-DTSTART:20261203T183000Z
-DTEND:20261203T203000Z
-DTSTAMP:20261130T143719Z
+DTSTART:20261203T190000Z
+DTEND:20261203T210000Z
+DTSTAMP:20261204T060124Z
 UID:match-795818@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795818/mir-vs-cgn-esports-vct-2027-e
  mea-kickoff-europe-qualifier-playoffs-playoffs-sf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795818/mir-vs-cgn-esports-vct-2027-emea-kickoff-eur
  ope-qualifier-playoffs-playoffs-sf-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - TBD vs TBD (G
- rand Final A)
+SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - Mandatory vs 
+ CGN Esports (Grand Final A)
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795819@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795819/tbd-vct-2027-emea-kickoff-eur
  ope-qualifier-playoffs-playoffs-gf-a
@@ -9018,33 +9018,33 @@ SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - Natus Vincere
   Junior vs F9 EICAR (Semifinal B)
 DTSTART:20261203T160000Z
 DTEND:20261203T180000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795821@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795821/natus-vincere-junior-vs-f9-ei
  car-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-b
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795821/natus-vincere-junior-vs-f9-eicar-vct-2027-em
  ea-kickoff-europe-qualifier-playoffs-playoffs-sf-b
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - UCAM Esports 
  Club vs Barça eSports (Semifinal B)
-DTSTART:20261203T183000Z
-DTEND:20261203T203000Z
-DTSTAMP:20261130T143719Z
+DTSTART:20261203T185000Z
+DTEND:20261203T205000Z
+DTSTAMP:20261204T060124Z
 UID:match-795822@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795822/ucam-esports-club-vs-bar-a-es
  ports-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-b
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795822/ucam-esports-club-vs-bar-a-esports-vct-2027-
  emea-kickoff-europe-qualifier-playoffs-playoffs-sf-b
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - TBD vs TBD (G
- rand Final B)
+SUMMARY:VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs - F9 EICAR vs B
+ arça eSports (Grand Final B)
 DTSTART:20261204T160000Z
 DTEND:20261204T180000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795823@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795823/tbd-vct-2027-emea-kickoff-eur
  ope-qualifier-playoffs-playoffs-gf-b
@@ -9222,11 +9222,11 @@ URL:https://www.vlr.gg/795963/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -ubsf-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - TBD vs TBD (Upper Se
- mifinal A)
+SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - QT DIG∞ vs SCARZ (
+ Upper Semifinal)
 DTSTART:20261205T100000Z
 DTEND:20261205T120000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795964@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795964/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-ubsf-a
@@ -9274,11 +9274,11 @@ URL:https://www.vlr.gg/795967/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -lr1-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - TBD vs TBD (Lower Ro
- und 1 A)
+SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - LFT vs FENNEL (Lower
+  Round 1)
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795968@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795968/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-lr1-a
@@ -9395,33 +9395,33 @@ SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - KIWOOM DRX vs ToBe G
  aming (Lower Round 2)
 DTSTART:20261203T080000Z
 DTEND:20261203T100000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-795645@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795645/tbd-vct-2027-pacific-kickoff-
  korea-qualifier-lr2-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795645/tbd-vct-2027-pacific-kickoff-korea-qualifier
  -lr2-a
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - Not Outdone Anywhere
   vs 30 Attack (Lower Round 2)
-DTSTART:20261203T100000Z
-DTEND:20261203T120000Z
-DTSTAMP:20261203T060123Z
+DTSTART:20261203T110000Z
+DTEND:20261203T130000Z
+DTSTAMP:20261204T060124Z
 UID:match-795646@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795646/tbd-vct-2027-pacific-kickoff-
  korea-qualifier-lr2-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795646/tbd-vct-2027-pacific-kickoff-korea-qualifier
  -lr2-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - TBD vs TBD (Lower Ro
- und 3 A)
+SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - KIWOOM DRX vs Not Ou
+ tdone Anywhere (Lower Round 3)
 DTSTART:20261204T100000Z
 DTEND:20261204T120000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261204T060124Z
 UID:match-795647@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795647/tbd-vct-2027-pacific-kickoff-
  korea-qualifier-lr3-a
@@ -10268,11 +10268,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - M&M vs VALO 5 WA
  KTU (Upper Semifinal)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796650@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796650/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796650/tbd-vct-2027-pacific-kickoff-indonesia-quali
  fier-ubsf
 END:VEVENT
@@ -10281,20 +10281,20 @@ SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - bONF1RE vs ATC t
  eam (Upper Semifinal)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796651@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796651/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796651/tbd-vct-2027-pacific-kickoff-indonesia-quali
  fier-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - TBD vs TBD (Uppe
- r Final)
+SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - M&M vs bONF1RE (
+ Upper Final)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796654@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796654/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-ubf
@@ -10316,37 +10316,37 @@ URL:https://www.vlr.gg/796659/tbd-vct-2027-pacific-kickoff-indonesia-quali
  fier-gf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - TBD vs TBD (Lowe
- r Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - NEVERLAND713 vs 
+ GEKKOU ESPORTS (Lower Round 1)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796652@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796652/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796652/tbd-vct-2027-pacific-kickoff-indonesia-quali
  fier-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - TBD vs TBD (Lowe
- r Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - Seventh Letter G
+ aming vs SENTINEL DOGS (Lower Round 1)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796653@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796653/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796653/tbd-vct-2027-pacific-kickoff-indonesia-quali
  fier-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - TBD vs TBD (Lowe
- r Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - ATC team vs NEVE
+ RLAND713 (Lower Round 2)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796655@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796655/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-lr2
@@ -10355,11 +10355,11 @@ URL:https://www.vlr.gg/796655/tbd-vct-2027-pacific-kickoff-indonesia-quali
  fier-lr2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - TBD vs TBD (Lowe
- r Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - Indonesia Qualifier - VALO 5 WAKTU vs 
+ Seventh Letter Gaming (Lower Round 2)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796656@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796656/tbd-vct-2027-pacific-kickoff-
  indonesia-qualifier-lr2
@@ -10411,20 +10411,20 @@ SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - Fourdaboy vs XO
  XO-01 (Qualifier 2 Upper Semifinal)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796699@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796699/tbd-vct-2027-pacific-kickoff-
  thailand-qualifier-2-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796699/tbd-vct-2027-pacific-kickoff-thailand-qualif
  ier-2-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - TBD vs TBD (Qua
- lifier 2 Upper Final)
+SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - OverPowered You
+ ths vs XOXO-01 (Qualifier 2 Upper Final)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796702@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796702/tbd-vct-2027-pacific-kickoff-
  thailand-qualifier-2-ubf
@@ -10446,37 +10446,37 @@ URL:https://www.vlr.gg/796707/tbd-vct-2027-pacific-kickoff-thailand-qualif
  ier-2-gf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - TBD vs TBD (Qua
- lifier 2 Lower Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - MF TEAM vs GODX
+  (Qualifier 2 Lower Round 1)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796700@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796700/tbd-vct-2027-pacific-kickoff-
  thailand-qualifier-2-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796700/tbd-vct-2027-pacific-kickoff-thailand-qualif
  ier-2-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - TBD vs TBD (Qua
- lifier 2 Lower Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - Salamander vs t
+ heodore (Qualifier 2 Lower Round 1)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796701@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796701/tbd-vct-2027-pacific-kickoff-
  thailand-qualifier-2-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796701/tbd-vct-2027-pacific-kickoff-thailand-qualif
  ier-2-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - TBD vs TBD (Qua
- lifier 2 Lower Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - Fourdaboy vs GO
+ DX (Qualifier 2 Lower Round 2)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796703@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796703/tbd-vct-2027-pacific-kickoff-
  thailand-qualifier-2-lr2
@@ -10485,11 +10485,11 @@ URL:https://www.vlr.gg/796703/tbd-vct-2027-pacific-kickoff-thailand-qualif
  ier-2-lr2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - TBD vs TBD (Qua
- lifier 2 Lower Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - Thailand Qualifier 2 - FREE RR vs Sala
+ mander (Qualifier 2 Lower Round 2)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261202T060350Z
+DTSTAMP:20261204T060124Z
 UID:match-796704@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796704/tbd-vct-2027-pacific-kickoff-
  thailand-qualifier-2-lr2
@@ -19157,37 +19157,37 @@ URL:https://www.vlr.gg/794452/sherpa-vs-dplus-esports-vct-2027-pacific-kic
  koff-korea-qualifier-gf-b
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Upper Semifinal)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - MIO AHP v
+ s Jade Lions (Qualifier 2 Upper Semifinal)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796840@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796840/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796840/tbd-vct-2027-pacific-kickoff-southeast-asia-
  qualifier-2-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Upper Semifinal)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - VOODOO ES
+ PORTS vs MC3D Esports (Qualifier 2 Upper Semifinal)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796841@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796841/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796841/tbd-vct-2027-pacific-kickoff-southeast-asia-
  qualifier-2-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Upper Final)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - Jade Lion
+ s vs VOODOO ESPORTS (Qualifier 2 Upper Final)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796844@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796844/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-ubf
@@ -19209,37 +19209,37 @@ URL:https://www.vlr.gg/796849/tbd-vct-2027-pacific-kickoff-southeast-asia-
  qualifier-2-gf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Lower Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - AURA vs F
+ rankie's Friends (Qualifier 2 Lower Round 1)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796842@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796842/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796842/tbd-vct-2027-pacific-kickoff-southeast-asia-
  qualifier-2-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Lower Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - ArtiXans 
+ vs Fortune Puwa (Qualifier 2 Lower Round 1)
 DTSTART:20261203T130000Z
 DTEND:20261203T150000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796843@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796843/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/796843/tbd-vct-2027-pacific-kickoff-southeast-asia-
  qualifier-2-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Lower Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - MC3D Espo
+ rts vs Frankie's Friends (Qualifier 2 Lower Round 2)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796845@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796845/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-lr2
@@ -19248,11 +19248,11 @@ URL:https://www.vlr.gg/796845/tbd-vct-2027-pacific-kickoff-southeast-asia-
  qualifier-2-lr2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - TBD vs TB
- D (Qualifier 2 Lower Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - Southeast Asia Qualifier 2 - MIO AHP v
+ s Fortune Puwa (Qualifier 2 Lower Round 2)
 DTSTART:20261204T110000Z
 DTEND:20261204T130000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261204T060124Z
 UID:match-796846@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/796846/tbd-vct-2027-pacific-kickoff-
  southeast-asia-qualifier-2-lr2
