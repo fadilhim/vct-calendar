@@ -6914,11 +6914,11 @@ SUMMARY:VCT 2027: America Kickoff - North America Qualifier Playoffs - YFP
   vs Shopify Rebellion Black (Grand Final)
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261207T060133Z
 UID:match-793742@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793742/tbd-vct-2027-america-kickoff-
  north-america-qualifier-playoffs-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/793742/tbd-vct-2027-america-kickoff-north-america-q
  ualifier-playoffs-gf
 END:VEVENT
@@ -7358,11 +7358,11 @@ SUMMARY:VCT 2027: America Kickoff - Brazil Qualifier Playoffs - 2Game Espo
  rts vs ELEVATE (Grand Final)
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261207T060133Z
 UID:match-792055@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/792055/tbd-vct-2027-america-kickoff-
  brazil-qualifier-playoffs-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/792055/tbd-vct-2027-america-kickoff-brazil-qualifie
  r-playoffs-gf
 END:VEVENT
@@ -7499,13 +7499,13 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: America Kickoff - LATAM South Qualifier Playoffs - 9z Gl
  obant vs EL LEGADO (Grand Final)
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-DTSTAMP:20261206T060134Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+DTSTAMP:20261207T060133Z
 UID:match-794844@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794844/tbd-vct-2027-america-kickoff-
  latam-south-qualifier-playoffs-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794844/tbd-vct-2027-america-kickoff-latam-south-qua
  lifier-playoffs-gf
 END:VEVENT
@@ -7707,13 +7707,13 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: America Kickoff - LATAM North Qualifier Playoffs - LEONE
  S vs FUEGO (Grand Final)
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-DTSTAMP:20261206T060134Z
+DTSTART:20261206T235000Z
+DTEND:20261207T015000Z
+DTSTAMP:20261207T060133Z
 UID:match-794183@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794183/tbd-vct-2027-america-kickoff-
  latam-north-qualifier-playoffs-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794183/tbd-vct-2027-america-kickoff-latam-north-qua
  lifier-playoffs-gf
 END:VEVENT
@@ -7919,11 +7919,11 @@ SUMMARY:VCT 2027: EMEA Kickoff - Türkiye Qualifier - Galatasaray Esports
  vs Eternal Fire (Grand Final)
 DTSTART:20261206T150000Z
 DTEND:20261206T170000Z
-DTSTAMP:20261205T060133Z
+DTSTAMP:20261207T060133Z
 UID:match-794135@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794135/tbd-vct-2027-emea-kickoff-t-r
  kiye-qualifier-playoffs-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/794135/tbd-vct-2027-emea-kickoff-t-rkiye-qualifier-
  playoffs-gf
 END:VEVENT
@@ -7958,11 +7958,11 @@ SUMMARY:VCT 2027: EMEA Kickoff - MENA Qualifier - Mix My Miks vs No Org No
   Problem (Grand Final)
 DTSTART:20261206T160000Z
 DTEND:20261206T180000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261207T060133Z
 UID:match-792551@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/792551/mix-my-miks-vs-no-org-no-prob
  lem-vct-2027-emea-kickoff-mena-qualifier-playoffs-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/792551/mix-my-miks-vs-no-org-no-problem-vct-2027-em
  ea-kickoff-mena-qualifier-playoffs-gf
 END:VEVENT
@@ -9302,35 +9302,35 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - REJECT vs FENNEL (Lo
  wer Round 2)
-DTSTART:20261206T070000Z
-DTEND:20261206T090000Z
-DTSTAMP:20261206T060134Z
+DTSTART:20261206T063000Z
+DTEND:20261206T083000Z
+DTSTAMP:20261207T060133Z
 UID:match-795970@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795970/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-lr2-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795970/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -lr2-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - SCARZ vs TBD (Lower 
- Round 3)
-DTSTART:20261206T100000Z
-DTEND:20261206T120000Z
-DTSTAMP:20261206T060134Z
+SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - SCARZ vs REJECT (Low
+ er Round 3)
+DTSTART:20261206T091000Z
+DTEND:20261206T111000Z
+DTSTAMP:20261207T060133Z
 UID:match-795971@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795971/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-lr3-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795971/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -lr3-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - TBD vs TBD (Lower Fi
- nal A)
+SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - TBD vs SCARZ (Lower 
+ Final)
 DTSTART:20261211T090000Z
 DTEND:20261211T110000Z
-DTSTAMP:20261130T143719Z
+DTSTAMP:20261207T060133Z
 UID:match-795972@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795972/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-lbf-a
@@ -9369,11 +9369,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - Nongshim RedForce vs
   VARREL (Grand Final)
 DTSTART:20261206T080000Z
 DTEND:20261206T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261207T060133Z
 UID:match-795642@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795642/tbd-vct-2027-pacific-kickoff-
  korea-qualifier-gf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795642/tbd-vct-2027-pacific-kickoff-korea-qualifier
  -gf-a
 END:VEVENT
@@ -20208,11 +20208,11 @@ URL:https://www.vlr.gg/777952/dragon-ranger-gaming-vs-nova-esports-vct-202
  6-china-threshold-week-1-gf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - BOOM Team Sec
- ret vs Xipto Esports (Upper Quarterfinal)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Team Secret x
+  BOOM vs Xipto Esports (Upper Quarterfinal)
 DTSTART:20261207T080000Z
 DTEND:20261207T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261207T060133Z
 UID:match-798083@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798083/boom-team-secret-vs-xipto-esp
  orts-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf
@@ -20388,5 +20388,18 @@ DESCRIPTION:Watch: https://www.vlr.gg/798096/tbd-vct-2027-pacific-kickoff-
 STATUS:TENTATIVE
 URL:https://www.vlr.gg/798096/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lbf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: America Kickoff - LATAM Final - 9z Globant vs LEONES (Gr
+ and Final)
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+DTSTAMP:20261207T060133Z
+UID:match-798650@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027
+ -america-kickoff-latam-final-gf
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027-america-kickof
+ f-latam-final-gf
 END:VEVENT
 END:VCALENDAR
