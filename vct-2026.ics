@@ -20212,11 +20212,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Team Secret x
   BOOM vs Xipto Esports (Upper Quarterfinal)
 DTSTART:20261207T080000Z
 DTEND:20261207T100000Z
-DTSTAMP:20261207T060133Z
+DTSTAMP:20261208T060133Z
 UID:match-798083@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798083/boom-team-secret-vs-xipto-esp
  orts-vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798083/boom-team-secret-vs-xipto-esports-vct-2027-p
  acific-kickoff-sea-qualifier-playoffs-ubqf
 END:VEVENT
@@ -20225,11 +20225,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - GODX vs Oasis
   Gaming (Upper Quarterfinal)
 DTSTART:20261207T100000Z
 DTEND:20261207T120000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261208T060133Z
 UID:match-798084@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798084/godx-vs-oasis-gaming-vct-2027
  -pacific-kickoff-sea-qualifier-playoffs-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798084/godx-vs-oasis-gaming-vct-2027-pacific-kickof
  f-sea-qualifier-playoffs-ubqf
 END:VEVENT
@@ -20238,11 +20238,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Fancy United
  Esports vs M&M (Upper Quarterfinal)
 DTSTART:20261208T060000Z
 DTEND:20261208T080000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261208T060133Z
 UID:match-798085@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798085/fancy-united-esports-vs-m-m-v
  ct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798085/fancy-united-esports-vs-m-m-vct-2027-pacific
  -kickoff-sea-qualifier-playoffs-ubqf
 END:VEVENT
@@ -20260,11 +20260,11 @@ URL:https://www.vlr.gg/798086/jade-lions-vs-sharper-esports-vct-2027-pacif
  ic-kickoff-sea-qualifier-playoffs-ubqf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (U
- pper Semifinal)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
+  vs Oasis Gaming (Upper Semifinal)
 DTSTART:20261208T100000Z
 DTEND:20261208T120000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261208T060133Z
 UID:match-798087@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798087/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-ubsf
@@ -20312,11 +20312,11 @@ URL:https://www.vlr.gg/798090/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-gf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (L
- ower Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Team Secret x
+  BOOM vs GODX (Lower Round 1)
 DTSTART:20261209T080000Z
 DTEND:20261209T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261208T060133Z
 UID:match-798091@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798091/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr1
