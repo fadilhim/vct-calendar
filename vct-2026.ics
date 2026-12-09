@@ -9237,9 +9237,9 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - Murash Gaming vs QT 
  DIG∞ (Upper Final)
-DTSTART:20261211T060000Z
-DTEND:20261211T080000Z
-DTSTAMP:20261206T060134Z
+DTSTART:20261211T040000Z
+DTEND:20261211T060000Z
+DTSTAMP:20261209T060133Z
 UID:match-795965@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795965/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-ubf-a
@@ -9328,9 +9328,9 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - TBD vs SCARZ (Lower 
  Final)
-DTSTART:20261211T090000Z
-DTEND:20261211T110000Z
-DTSTAMP:20261207T060133Z
+DTSTART:20261211T080000Z
+DTEND:20261211T100000Z
+DTSTAMP:20261209T060133Z
 UID:match-795972@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795972/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-lbf-a
@@ -20249,48 +20249,48 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Jade Lions vs
   Sharper Esports (Upper Quarterfinal)
-DTSTART:20261208T080000Z
-DTEND:20261208T100000Z
-DTSTAMP:20261206T060134Z
+DTSTART:20261208T090000Z
+DTEND:20261208T110000Z
+DTSTAMP:20261209T060133Z
 UID:match-798086@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798086/jade-lions-vs-sharper-esports
  -vct-2027-pacific-kickoff-sea-qualifier-playoffs-ubqf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798086/jade-lions-vs-sharper-esports-vct-2027-pacif
  ic-kickoff-sea-qualifier-playoffs-ubqf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
   vs Oasis Gaming (Upper Semifinal)
-DTSTART:20261208T100000Z
-DTEND:20261208T120000Z
-DTSTAMP:20261208T060133Z
+DTSTART:20261208T121000Z
+DTEND:20261208T141000Z
+DTSTAMP:20261209T060133Z
 UID:match-798087@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798087/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798087/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (U
- pper Semifinal)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Fancy United 
+ Esports vs Jade Lions (Upper Semifinal)
 DTSTART:20261209T060000Z
 DTEND:20261209T080000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261209T060133Z
 UID:match-798088@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798088/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-ubsf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798088/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-ubsf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (U
- pper Final)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
+  vs TBD (Upper Final)
 DTSTART:20261211T080000Z
 DTEND:20261211T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261209T060133Z
 UID:match-798089@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798089/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-ubf
@@ -20325,11 +20325,11 @@ URL:https://www.vlr.gg/798091/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (L
- ower Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - M&M vs Sharpe
+ r Esports (Lower Round 1)
 DTSTART:20261209T100000Z
 DTEND:20261209T120000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261209T060133Z
 UID:match-798092@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798092/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr1
@@ -20351,11 +20351,11 @@ URL:https://www.vlr.gg/798093/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lr2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (L
- ower Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Oasis Gaming 
+ vs TBD (Lower Round 2)
 DTSTART:20261210T100000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261209T060133Z
 UID:match-798094@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798094/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr2
@@ -20401,5 +20401,18 @@ DESCRIPTION:Watch: https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027
 STATUS:TENTATIVE
 URL:https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027-america-kickof
  f-latam-final-gf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: America Kickoff - Last Chance Qualifier - TBD vs TBD (Gr
+ and Final)
+DTSTART:20261218T180000Z
+DTEND:20261218T200000Z
+DTSTAMP:20261209T060133Z
+UID:match-799044@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/799044/tbd-vct-2027-america-kickoff-
+ last-chance-qualifier-gf
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/799044/tbd-vct-2027-america-kickoff-last-chance-qua
+ lifier-gf
 END:VEVENT
 END:VCALENDAR
