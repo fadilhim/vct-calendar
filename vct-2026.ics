@@ -20287,10 +20287,10 @@ URL:https://www.vlr.gg/798088/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
-  vs TBD (Upper Final)
+  vs Fancy United Esports (Upper Final)
 DTSTART:20261211T080000Z
 DTEND:20261211T100000Z
-DTSTAMP:20261209T060133Z
+DTSTAMP:20261210T060133Z
 UID:match-798089@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798089/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-ubf
@@ -20314,35 +20314,35 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Team Secret x
   BOOM vs GODX (Lower Round 1)
-DTSTART:20261209T080000Z
-DTEND:20261209T100000Z
-DTSTAMP:20261208T060133Z
+DTSTART:20261209T093000Z
+DTEND:20261209T113000Z
+DTSTAMP:20261210T060133Z
 UID:match-798091@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798091/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798091/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lr1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - M&M vs Sharpe
  r Esports (Lower Round 1)
-DTSTART:20261209T100000Z
-DTEND:20261209T120000Z
-DTSTAMP:20261209T060133Z
+DTSTART:20261209T112500Z
+DTEND:20261209T132500Z
+DTSTAMP:20261210T060133Z
 UID:match-798092@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798092/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798092/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lr1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (L
- ower Round 2)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Jade Lions vs
+  GODX (Lower Round 2)
 DTSTART:20261210T080000Z
 DTEND:20261210T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261210T060133Z
 UID:match-798093@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798093/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr2
@@ -20352,10 +20352,10 @@ URL:https://www.vlr.gg/798093/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Oasis Gaming 
- vs TBD (Lower Round 2)
+ vs Sharper Esports (Lower Round 2)
 DTSTART:20261210T100000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261209T060133Z
+DTSTAMP:20261210T060133Z
 UID:match-798094@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798094/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr2
