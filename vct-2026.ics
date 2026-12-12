@@ -9248,15 +9248,15 @@ URL:https://www.vlr.gg/795965/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -ubf-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - QT DIG∞ vs TBD (Gr
- and Final)
+SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - QT DIG∞ vs Murash 
+ Gaming (Grand Final)
 DTSTART:20261212T050000Z
 DTEND:20261212T070000Z
-DTSTAMP:20261211T060134Z
+DTSTAMP:20261212T060133Z
 UID:match-795966@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795966/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-gf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795966/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -gf-a
 END:VEVENT
@@ -9328,13 +9328,13 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Japan Qualifier - Murash Gaming vs SCA
  RZ (Lower Final)
-DTSTART:20261211T080000Z
-DTEND:20261211T100000Z
-DTSTAMP:20261211T060134Z
+DTSTART:20261211T070500Z
+DTEND:20261211T090500Z
+DTSTAMP:20261212T060133Z
 UID:match-795972@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/795972/tbd-vct-2027-pacific-kickoff-
  japan-qualifier-lbf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/795972/tbd-vct-2027-pacific-kickoff-japan-qualifier
  -lbf-a
 END:VEVENT
@@ -20290,20 +20290,20 @@ SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
   vs Fancy United Esports (Upper Final)
 DTSTART:20261211T080000Z
 DTEND:20261211T100000Z
-DTSTAMP:20261210T060133Z
+DTSTAMP:20261212T060134Z
 UID:match-798089@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798089/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-ubf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798089/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-ubf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (G
- rand Final)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
+  vs TBD (Grand Final)
 DTSTART:20261213T080000Z
 DTEND:20261213T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261212T060134Z
 UID:match-798090@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798090/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-gf
@@ -20366,22 +20366,22 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - GODX vs Sharp
  er Esports (Lower Round 3)
-DTSTART:20261211T100000Z
-DTEND:20261211T120000Z
-DTSTAMP:20261211T060134Z
+DTSTART:20261211T104000Z
+DTEND:20261211T124000Z
+DTSTAMP:20261212T060134Z
 UID:match-798095@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798095/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lr3
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798095/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lr3
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - TBD vs TBD (L
- ower Final)
+SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Fancy United 
+ Esports vs Sharper Esports (Lower Final)
 DTSTART:20261212T080000Z
 DTEND:20261212T100000Z
-DTSTAMP:20261206T060134Z
+DTSTAMP:20261212T060134Z
 UID:match-798096@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798096/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lbf
@@ -20392,9 +20392,9 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: America Kickoff - LATAM Final - 9z Globant vs LEONES (Gr
  and Final)
-DTSTART:20261216T200000Z
-DTEND:20261216T220000Z
-DTSTAMP:20261207T060133Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+DTSTAMP:20261212T060134Z
 UID:match-798650@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027
  -america-kickoff-latam-final-gf
@@ -20414,5 +20414,346 @@ DESCRIPTION:Watch: https://www.vlr.gg/799044/tbd-vct-2027-america-kickoff-
 STATUS:TENTATIVE
 URL:https://www.vlr.gg/799044/tbd-vct-2027-america-kickoff-last-chance-qua
  lifier-gf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 1 A)
+DTSTART:20270111T100000Z
+DTEND:20270111T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800951@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800951/tbd-vct-2027-pacific-kickoff-
+ ur1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800951/tbd-vct-2027-pacific-kickoff-ur1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 1 A)
+DTSTART:20270111T130000Z
+DTEND:20270111T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800952@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800952/tbd-vct-2027-pacific-kickoff-
+ ur1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800952/tbd-vct-2027-pacific-kickoff-ur1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 1 A)
+DTSTART:20270112T100000Z
+DTEND:20270112T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800953@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800953/tbd-vct-2027-pacific-kickoff-
+ ur1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800953/tbd-vct-2027-pacific-kickoff-ur1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 1 A)
+DTSTART:20270112T130000Z
+DTEND:20270112T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800954@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800954/tbd-vct-2027-pacific-kickoff-
+ ur1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800954/tbd-vct-2027-pacific-kickoff-ur1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 2 A)
+DTSTART:20270113T100000Z
+DTEND:20270113T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800955@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800955/tbd-vct-2027-pacific-kickoff-
+ ur2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800955/tbd-vct-2027-pacific-kickoff-ur2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 2 A)
+DTSTART:20270113T130000Z
+DTEND:20270113T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800956@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800956/tbd-vct-2027-pacific-kickoff-
+ ur2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800956/tbd-vct-2027-pacific-kickoff-ur2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 2 A)
+DTSTART:20270114T100000Z
+DTEND:20270114T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800957@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800957/tbd-vct-2027-pacific-kickoff-
+ ur2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800957/tbd-vct-2027-pacific-kickoff-ur2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 2 A)
+DTSTART:20270114T130000Z
+DTEND:20270114T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800958@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800958/tbd-vct-2027-pacific-kickoff-
+ ur2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800958/tbd-vct-2027-pacific-kickoff-ur2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 3 A)
+DTSTART:20270117T100000Z
+DTEND:20270117T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800959@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800959/tbd-vct-2027-pacific-kickoff-
+ ur3-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800959/tbd-vct-2027-pacific-kickoff-ur3-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Round 3 A)
+DTSTART:20270117T130000Z
+DTEND:20270117T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800960@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800960/tbd-vct-2027-pacific-kickoff-
+ ur3-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800960/tbd-vct-2027-pacific-kickoff-ur3-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Upper Final A)
+DTSTART:20270128T100000Z
+DTEND:20270128T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800961@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800961/tbd-vct-2027-pacific-kickoff-
+ ubf-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800961/tbd-vct-2027-pacific-kickoff-ubf-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Grand Final A)
+DTSTART:20270131T100000Z
+DTEND:20270131T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800962@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800962/tbd-vct-2027-pacific-kickoff-
+ gf-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800962/tbd-vct-2027-pacific-kickoff-gf-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 1 A)
+DTSTART:20270115T100000Z
+DTEND:20270115T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800963@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800963/tbd-vct-2027-pacific-kickoff-
+ mr1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800963/tbd-vct-2027-pacific-kickoff-mr1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 1 A)
+DTSTART:20270115T130000Z
+DTEND:20270115T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800964@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800964/tbd-vct-2027-pacific-kickoff-
+ mr1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800964/tbd-vct-2027-pacific-kickoff-mr1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 1 A)
+DTSTART:20270116T100000Z
+DTEND:20270116T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800965@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800965/tbd-vct-2027-pacific-kickoff-
+ mr1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800965/tbd-vct-2027-pacific-kickoff-mr1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 1 A)
+DTSTART:20270116T130000Z
+DTEND:20270116T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800966@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800966/tbd-vct-2027-pacific-kickoff-
+ mr1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800966/tbd-vct-2027-pacific-kickoff-mr1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 2 A)
+DTSTART:20270119T100000Z
+DTEND:20270119T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800967@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800967/tbd-vct-2027-pacific-kickoff-
+ mr2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800967/tbd-vct-2027-pacific-kickoff-mr2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 2 A)
+DTSTART:20270119T130000Z
+DTEND:20270119T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800968@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800968/tbd-vct-2027-pacific-kickoff-
+ mr2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800968/tbd-vct-2027-pacific-kickoff-mr2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 3 A)
+DTSTART:20270121T100000Z
+DTEND:20270121T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800969@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800969/tbd-vct-2027-pacific-kickoff-
+ mr3-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800969/tbd-vct-2027-pacific-kickoff-mr3-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 3 A)
+DTSTART:20270121T130000Z
+DTEND:20270121T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800970@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800970/tbd-vct-2027-pacific-kickoff-
+ mr3-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800970/tbd-vct-2027-pacific-kickoff-mr3-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Round 4 A)
+DTSTART:20270128T130000Z
+DTEND:20270128T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800971@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800971/tbd-vct-2027-pacific-kickoff-
+ mr4-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800971/tbd-vct-2027-pacific-kickoff-mr4-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Middle Final A)
+DTSTART:20270129T100000Z
+DTEND:20270129T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800972@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800972/tbd-vct-2027-pacific-kickoff-
+ mbf-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800972/tbd-vct-2027-pacific-kickoff-mbf-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 1 A)
+DTSTART:20270120T100000Z
+DTEND:20270120T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800973@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800973/tbd-vct-2027-pacific-kickoff-
+ lr1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800973/tbd-vct-2027-pacific-kickoff-lr1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 1 A)
+DTSTART:20270120T130000Z
+DTEND:20270120T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800974@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800974/tbd-vct-2027-pacific-kickoff-
+ lr1-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800974/tbd-vct-2027-pacific-kickoff-lr1-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 2 A)
+DTSTART:20270123T100000Z
+DTEND:20270123T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800975@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800975/tbd-vct-2027-pacific-kickoff-
+ lr2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800975/tbd-vct-2027-pacific-kickoff-lr2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 2 A)
+DTSTART:20270123T130000Z
+DTEND:20270123T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800976@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800976/tbd-vct-2027-pacific-kickoff-
+ lr2-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800976/tbd-vct-2027-pacific-kickoff-lr2-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 3 A)
+DTSTART:20270124T100000Z
+DTEND:20270124T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800977@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800977/tbd-vct-2027-pacific-kickoff-
+ lr3-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800977/tbd-vct-2027-pacific-kickoff-lr3-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 3 A)
+DTSTART:20270124T130000Z
+DTEND:20270124T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800978@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800978/tbd-vct-2027-pacific-kickoff-
+ lr3-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800978/tbd-vct-2027-pacific-kickoff-lr3-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 4 A)
+DTSTART:20270127T100000Z
+DTEND:20270127T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800979@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800979/tbd-vct-2027-pacific-kickoff-
+ lr4-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800979/tbd-vct-2027-pacific-kickoff-lr4-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Round 5 A)
+DTSTART:20270129T130000Z
+DTEND:20270129T150000Z
+DTSTAMP:20261212T060134Z
+UID:match-800980@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800980/tbd-vct-2027-pacific-kickoff-
+ lr5-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800980/tbd-vct-2027-pacific-kickoff-lr5-a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: Pacific Kickoff - TBD vs TBD (Lower Final A)
+DTSTART:20270130T100000Z
+DTEND:20270130T120000Z
+DTSTAMP:20261212T060134Z
+UID:match-800981@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/800981/tbd-vct-2027-pacific-kickoff-
+ lbf-a
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/800981/tbd-vct-2027-pacific-kickoff-lbf-a
 END:VEVENT
 END:VCALENDAR
