@@ -20300,10 +20300,10 @@ URL:https://www.vlr.gg/798089/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Xipto Esports
-  vs TBD (Grand Final)
+  vs Sharper Esports (Grand Final)
 DTSTART:20261213T080000Z
 DTEND:20261213T100000Z
-DTSTAMP:20261212T060134Z
+DTSTAMP:20261213T060134Z
 UID:match-798090@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798090/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-gf
@@ -20381,11 +20381,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - SEA Qualifier Playoffs - Fancy United
  Esports vs Sharper Esports (Lower Final)
 DTSTART:20261212T080000Z
 DTEND:20261212T100000Z
-DTSTAMP:20261212T060134Z
+DTSTAMP:20261213T060134Z
 UID:match-798096@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798096/tbd-vct-2027-pacific-kickoff-
  sea-qualifier-playoffs-lbf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798096/tbd-vct-2027-pacific-kickoff-sea-qualifier-p
  layoffs-lbf
 END:VEVENT
