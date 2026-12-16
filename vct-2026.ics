@@ -20759,11 +20759,11 @@ STATUS:TENTATIVE
 URL:https://www.vlr.gg/800981/tbd-vct-2027-pacific-kickoff-lbf-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - TBD vs TBD (Upper Semifi
- nal A)
+SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - Revenant XSpark vs Sharp
+ er Esports (Upper Semifinal)
 DTSTART:20261217T080000Z
 DTEND:20261217T100000Z
-DTSTAMP:20261214T060135Z
+DTSTAMP:20261216T060135Z
 UID:match-801733@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801733/tbd-vct-2027-pacific-kickoff-
  last-chance-ubsf-a
@@ -20772,11 +20772,11 @@ URL:https://www.vlr.gg/801733/tbd-vct-2027-pacific-kickoff-last-chance-ubs
  f-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - TBD vs TBD (Upper Semifi
- nal A)
-DTSTART:20261217T080000Z
-DTEND:20261217T100000Z
-DTSTAMP:20261214T060135Z
+SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - Kryon Esports vs MeatZn 
+ (Upper Semifinal)
+DTSTART:20261217T100000Z
+DTEND:20261217T120000Z
+DTSTAMP:20261216T060135Z
 UID:match-801734@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801734/tbd-vct-2027-pacific-kickoff-
  last-chance-ubsf-a
