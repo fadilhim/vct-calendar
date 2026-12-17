@@ -17702,10 +17702,10 @@ URL:https://www.vlr.gg/793848/kawaii-heroes-vs-zest-academy-vct-2027-pacif
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - Project_Lagrange vs 
- WGS X (Round of 32)
+ World Game Star (Round of 32)
 DTSTART:20261125T080000Z
 DTEND:20261125T100000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261217T060137Z
 UID:match-793849@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793849/project-lagrange-vs-wgs-x-vct
  -2027-pacific-kickoff-korea-qualifier-ro32-d1-a
@@ -17857,11 +17857,11 @@ URL:https://www.vlr.gg/793860/nerd-famliy-vs-vct-2027-pacific-kickoff-kore
  a-qualifier-ro16-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - Zest academy vs WGS 
- X (Round of 16 A)
+SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - Zest academy vs Worl
+ d Game Star (Round of 16 A)
 DTSTART:20261125T090000Z
 DTEND:20261125T110000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261217T060137Z
 UID:match-793861@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/793861/zest-academy-vs-wgs-x-vct-202
  7-pacific-kickoff-korea-qualifier-ro16-a
@@ -18910,11 +18910,11 @@ URL:https://www.vlr.gg/794432/4kb-vs-celestia-comet-vct-2027-pacific-kicko
  ff-korea-qualifier-ro32-b
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - WGS X vs TEAM QQ (Ro
- und of 32 B)
+SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - World Game Star vs T
+ EAM QQ (Round of 32 B)
 DTSTART:20261126T080000Z
 DTEND:20261126T100000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261217T060137Z
 UID:match-794433@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794433/wgs-x-vs-team-qq-vct-2027-pac
  ific-kickoff-korea-qualifier-ro32-b
@@ -19027,11 +19027,11 @@ URL:https://www.vlr.gg/794442/hunters-vs-dplus-esports-vct-2027-pacific-ki
  ckoff-korea-qualifier-ro16-b
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - 4kb vs WGS X (Round 
- of 16 B)
+SUMMARY:VCT 2027: Pacific Kickoff - Korea Qualifier - 4kb vs World Game St
+ ar (Round of 16 B)
 DTSTART:20261126T090000Z
 DTEND:20261126T110000Z
-DTSTAMP:20261203T060123Z
+DTSTAMP:20261217T060137Z
 UID:match-794443@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/794443/4kb-vs-wgs-x-vct-2027-pacific
  -kickoff-korea-qualifier-ro16-b
@@ -20392,13 +20392,13 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: America Kickoff - LATAM Final - 9z Globant vs LEONES (Gr
  and Final)
-DTSTART:20261216T180000Z
-DTEND:20261216T200000Z
-DTSTAMP:20261212T060134Z
+DTSTART:20261216T200000Z
+DTEND:20261216T220000Z
+DTSTAMP:20261217T060137Z
 UID:match-798650@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027
  -america-kickoff-latam-final-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/798650/9z-globant-vs-leones-vct-2027-america-kickof
  f-latam-final-gf
 END:VEVENT
@@ -21176,10 +21176,11 @@ URL:https://www.vlr.gg/801939/leviat-n-vs-mibr-vct-2027-americas-kickoff-u
  r1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Americas Kickoff - TBD vs 2Game Esports (Upper Round 1)
+SUMMARY:VCT 2027: Americas Kickoff - 9z Globant vs 2Game Esports (Upper Ro
+ und 1)
 DTSTART:20270114T230000Z
 DTEND:20270115T010000Z
-DTSTAMP:20261215T060135Z
+DTSTAMP:20261217T060137Z
 UID:match-801940@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801940/2game-esports-vs-tbd-vct-2027
  -americas-kickoff-ur1
