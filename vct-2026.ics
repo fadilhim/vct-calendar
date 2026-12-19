@@ -20407,11 +20407,11 @@ SUMMARY:VCT 2027: America Kickoff - Last Chance Qualifier - YFP vs LEONES
  (Grand Final)
 DTSTART:20261218T200000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261218T060134Z
+DTSTAMP:20261219T060136Z
 UID:match-799044@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/799044/tbd-vct-2027-america-kickoff-
  last-chance-qualifier-gf
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/799044/tbd-vct-2027-america-kickoff-last-chance-qua
  lifier-gf
 END:VEVENT
@@ -20789,20 +20789,20 @@ SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - Sharper Esports vs MeatZ
  n (Upper Final)
 DTSTART:20261218T080000Z
 DTEND:20261218T100000Z
-DTSTAMP:20261218T060134Z
+DTSTAMP:20261219T060136Z
 UID:match-801735@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801735/tbd-vct-2027-pacific-kickoff-
  last-chance-ubf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/801735/tbd-vct-2027-pacific-kickoff-last-chance-ubf
  -a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - TBD vs TBD (Grand Final 
- A)
+SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - MeatZn vs TBD (Grand Fin
+ al)
 DTSTART:20261220T080000Z
 DTEND:20261220T100000Z
-DTSTAMP:20261214T060135Z
+DTSTAMP:20261219T060136Z
 UID:match-801736@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801736/tbd-vct-2027-pacific-kickoff-
  last-chance-gf-a
@@ -20813,22 +20813,22 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - Revenant XSpark vs Kryon
   Esports (Lower Round 1)
-DTSTART:20261218T100000Z
-DTEND:20261218T120000Z
-DTSTAMP:20261218T060134Z
+DTSTART:20261218T110500Z
+DTEND:20261218T130500Z
+DTSTAMP:20261219T060136Z
 UID:match-801737@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801737/tbd-vct-2027-pacific-kickoff-
  last-chance-lr1-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/801737/tbd-vct-2027-pacific-kickoff-last-chance-lr1
  -a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - TBD vs TBD (Lower Final 
- A)
+SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - Sharper Esports vs Kryon
+  Esports (Lower Final)
 DTSTART:20261219T080000Z
 DTEND:20261219T100000Z
-DTSTAMP:20261214T060135Z
+DTSTAMP:20261219T060136Z
 UID:match-801738@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801738/tbd-vct-2027-pacific-kickoff-
  last-chance-lbf-a
@@ -21189,10 +21189,10 @@ URL:https://www.vlr.gg/801940/2game-esports-vs-tbd-vct-2027-americas-kicko
  ff-ur1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Americas Kickoff - KRÜ Esports vs TBD (Upper Round 1)
+SUMMARY:VCT 2027: Americas Kickoff - KRÜ Esports vs YFP (Upper Round 1)
 DTSTART:20270115T200000Z
 DTEND:20270115T220000Z
-DTSTAMP:20261215T060135Z
+DTSTAMP:20261219T060136Z
 UID:match-801941@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801941/kr-esports-vs-tbd-vct-2027-am
  ericas-kickoff-ur1
