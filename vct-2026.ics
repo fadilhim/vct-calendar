@@ -20451,10 +20451,11 @@ STATUS:TENTATIVE
 URL:https://www.vlr.gg/800953/tbd-vct-2027-pacific-kickoff-ur1-a
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VCT 2027: Pacific Kickoff - TBD vs Xipto Esports (Upper Round 1)
+SUMMARY:VCT 2027: Pacific Kickoff - Sharper Esports vs Xipto Esports (Uppe
+ r Round 1)
 DTSTART:20270112T130000Z
 DTEND:20270112T150000Z
-DTSTAMP:20261214T060135Z
+DTSTAMP:20261221T060138Z
 UID:match-800954@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/800954/tbd-vct-2027-pacific-kickoff-
  ur1-a
@@ -20802,11 +20803,11 @@ SUMMARY:VCT 2027: Pacific Kickoff - Last Chance - MeatZn vs Sharper Esport
  s (Grand Final)
 DTSTART:20261220T080000Z
 DTEND:20261220T100000Z
-DTSTAMP:20261220T060135Z
+DTSTAMP:20261221T060138Z
 UID:match-801736@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801736/tbd-vct-2027-pacific-kickoff-
  last-chance-gf-a
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 URL:https://www.vlr.gg/801736/tbd-vct-2027-pacific-kickoff-last-chance-gf-
  a
 END:VEVENT
@@ -21481,9 +21482,9 @@ URL:https://www.vlr.gg/801966/tbd-vct-2027-americas-kickoff-lr3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCT 2027: Americas Kickoff - TBD vs TBD (Lower Round 4)
-DTSTART:20270103T200000Z
-DTEND:20270103T220000Z
-DTSTAMP:20261215T060135Z
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+DTSTAMP:20261221T060138Z
 UID:match-801967@vlr.gg
 DESCRIPTION:Watch: https://www.vlr.gg/801967/tbd-vct-2027-americas-kickoff
  -lr4
