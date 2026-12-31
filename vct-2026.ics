@@ -21512,4 +21512,102 @@ DESCRIPTION:Watch: https://www.vlr.gg/801969/tbd-vct-2027-americas-kickoff
 STATUS:TENTATIVE
 URL:https://www.vlr.gg/801969/tbd-vct-2027-americas-kickoff-lbf
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - Nova Esports vs Weibo Gaming (Upper Roun
+ d 1)
+DTSTART:20270114T090000Z
+DTEND:20270114T110000Z
+DTSTAMP:20261231T060136Z
+UID:match-805804@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805804/nova-esports-vs-weibo-gaming-
+ vct-2027-china-kickoff-ur1
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805804/nova-esports-vs-weibo-gaming-vct-2027-china-
+ kickoff-ur1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - Dragon Ranger Gaming vs A Team (Upper Ro
+ und 1)
+DTSTART:20270114T120000Z
+DTEND:20270114T140000Z
+DTSTAMP:20261231T060136Z
+UID:match-805805@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805805/dragon-ranger-gaming-vs-a-tea
+ m-vct-2027-china-kickoff-ur1
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805805/dragon-ranger-gaming-vs-a-team-vct-2027-chin
+ a-kickoff-ur1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - Trace Esports vs Bilibili Gaming (Upper 
+ Round 1)
+DTSTART:20270115T090000Z
+DTEND:20270115T110000Z
+DTSTAMP:20261231T060136Z
+UID:match-805806@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805806/trace-esports-vs-bilibili-gam
+ ing-vct-2027-china-kickoff-ur1
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805806/trace-esports-vs-bilibili-gaming-vct-2027-ch
+ ina-kickoff-ur1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - Any Questions Gaming vs All Gamers (Uppe
+ r Round 1)
+DTSTART:20270115T120000Z
+DTEND:20270115T140000Z
+DTSTAMP:20261231T060136Z
+UID:match-805807@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805807/any-questions-gaming-vs-all-g
+ amers-vct-2027-china-kickoff-ur1
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805807/any-questions-gaming-vs-all-gamers-vct-2027-
+ china-kickoff-ur1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - JD Gaming vs TBD (Upper Round 2)
+DTSTART:20270116T090000Z
+DTEND:20270116T110000Z
+DTSTAMP:20261231T060136Z
+UID:match-805808@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805808/jd-gaming-vs-tbd-vct-2027-chi
+ na-kickoff-ur2
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805808/jd-gaming-vs-tbd-vct-2027-china-kickoff-ur2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - EDward Gaming vs TBD (Upper Round 2)
+DTSTART:20270116T120000Z
+DTEND:20270116T140000Z
+DTSTAMP:20261231T060136Z
+UID:match-805809@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805809/edward-gaming-vs-tbd-vct-2027
+ -china-kickoff-ur2
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805809/edward-gaming-vs-tbd-vct-2027-china-kickoff-
+ ur2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - TYLOO vs TBD (Upper Round 2)
+DTSTART:20270117T090000Z
+DTEND:20270117T110000Z
+DTSTAMP:20261231T060136Z
+UID:match-805810@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805810/tyloo-vs-tbd-vct-2027-china-k
+ ickoff-ur2
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805810/tyloo-vs-tbd-vct-2027-china-kickoff-ur2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VCT 2027: China Kickoff - Xi Lai Gaming vs TBD (Upper Round 2)
+DTSTART:20270117T120000Z
+DTEND:20270117T140000Z
+DTSTAMP:20261231T060136Z
+UID:match-805811@vlr.gg
+DESCRIPTION:Watch: https://www.vlr.gg/805811/xi-lai-gaming-vs-tbd-vct-2027
+ -china-kickoff-ur2
+STATUS:TENTATIVE
+URL:https://www.vlr.gg/805811/xi-lai-gaming-vs-tbd-vct-2027-china-kickoff-
+ ur2
+END:VEVENT
 END:VCALENDAR
